@@ -9,6 +9,7 @@ module.exports = [
   },
   {
     files: ['**/*.ts'],
+
     // Override or add rules here
     rules: {
       semi: 'error',

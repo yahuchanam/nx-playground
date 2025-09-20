@@ -3,5 +3,5 @@ export default {
   transform: {
     '^.+\\.[tj]s$': ['ts-jest', { tsconfig: '<rootDir>/tsconfig.json' }],
   },
-  coverageDirectory: './coverage',
+  coverageDirectory: './coverage'
 };
